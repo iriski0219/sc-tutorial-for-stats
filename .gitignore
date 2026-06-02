@@ -1,6 +1,8 @@
 # 데이터는 커밋하지 않음 — raw는 10x에서 다운로드, processed는 노트북 실행으로 재생성
 data/raw/
 data/processed/
+# scanpy.datasets.paul15()가 notebooks/data/ 에 캐시하는 파일
+notebooks/data/
 
 # Python
 __pycache__/
